@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- cdn tailiwnd css -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-200">
+    <header></header>
+    <main>
+      <h1
+        class="text-center font-bold text-2xl mt-2 mb-1 underline text-yellow-900"
+      >
+        Practice 1 day:
+      </h1>
+
+      <h1 class="p-7 text-2xl">Hover and its states:</h1>
+      <!-- hover state -->
+      <h1 class="p-1 text-2xl">Hover state:</h1>
+      <button
+        class="border mt-3 ml-4 rounded bg-blue-600 px-4 py-2 text-white hover:bg-blue-500 cursor-pointer"
+      >
+        Click Me
+      </button>
+      <!-- focus state -->
+      <h1 class="p-1 text-2xl">Focus state:</h1>
+
+      <input
+        type="text"
+        class="border border-black rounded bg-yellow-200 ml-7 mt-7 focus:bg-yellow-300 p-1 text-white"
+      />
+      <!-- ring state -->
+      <h1 class="p-1 text-2xl">Ring state:</h1>
+
+      <input
+        type="text"
+        class="border border-black rounded ml-7 mt-7 focus:ring-2"
+      />
+      <!-- active state -->
+      <h1 class="p-1 text-2xl">active state:</h1>
+      <input
+        type="text"
+        class="border border-black rounded active:bg-gray-300 mt-7 ml-7"
+      />
+      <!-- visted state -->
+      <h1 class="p-1 text-2xl">visted state:</h1>
+
+      <a
+        href="#"
+        class="border-b border-blue-500 visited:border-yellow-500 mt-7 ml-7"
+      >
+        Border changes on visited
+      </a>
+      <!-- read-only state -->
+
+      <h1 class="p-1 text-2xl">read-only state:</h1>
+      <input
+        type="text"
+        readonly
+        class="border p-2 read-only:bg-gray-200 mt-7 ml-7 read-only:text-gray-500"
+        placeholder="this for read-only"
+      />
+      <!-- invalid state -->
+
+      <h1 class="p-1 text-2xl">invalid state:</h1>
+      <div>
+        <input
+          type="email"
+          class="border p-2 invalid:border-red-500 invalid:text-red-600 mt-7 ml-7"
+        />
+      </div>
+      <!-- required state -->
+      <h1 class="p-1 text-2xl">required state:</h1>
+      <input type="text" class="mt-7 ml-7 border rounded" required />
+
+      <!-- preflight mean that use to remove the default value of the element such as h1 etc; -->
+
+      <!-- padding -->
+      <h1 class="p-1 text-2xl">padding:</h1>
+
+      <div class="border rounded w-[400px] h-[100px] mt-7 ml-7 p-7 bg-blue-200">
+        this text are show the padding giv es to element
+      </div>
+      <div
+        class="border rounded w-[400px] h-[100px] mt-7 ml-7 pt-7 bg-blue-400"
+      >
+        this text are show the padding giv es to element
+      </div>
+      <div
+        class="border rounded w-[400px] h-[100px] mt-7 ml-7 pl-7 bg-gray-200"
+      >
+        this text are show the padding giv es to element
+      </div>
+      <div
+        class="border rounded w-[400px] h-[100px] mt-7 ml-7 pb-7 bg-yellow-200"
+      >
+        this text are show the padding giv es to element
+      </div>
+
+      <!-- margin -->
+      <h1 class="p-1 text-2xl">margin:</h1>
+
+      <div class="border rounded w-[300px] h-[100px] m-10 bg-blue-200">
+        this box are show the margin gives to dsisvs element
+      </div>
+      <div class="border rounded w-[300px] h-[100px] mt-10 bg-blue-300">
+        this box are show the margin gives to dsisvs element
+      </div>
+      <div class="border rounded w-[300px] h-[100px] ml-10 bg-gray-200">
+        this box are show the margin gives to dsisvs element
+      </div>
+      <div class="border rounded w-[300px] h-[100px] mb-10 bg-yellow-200">
+        this box are show the margin gives to dsisvs element
+      </div>
+      <!-- width  -->
+      <h1 class="p-1 text-2xl">width:</h1>
+
+      <div class="border rounded bg-yellow-200 p-2 w-96">
+        this box are show width of the element
+      </div>
+      <!-- arbitrary value -->
+      <div class="border rounded bg-yellow-200 p-2 w-[600px] mt-5">
+        this box are show width of the element
+      </div>
+      <!-- maximum width  -->
+      <h1 class="p-1 text-2xl">max-width:</h1>
+      <div class="border rounded bg-yellow-200 p-2 max-w-[900px] mt-5">
+        this box are show width of the element
+      </div>
+      <!-- minimum width  -->
+      <h1 class="p-1 text-2xl">min-width:</h1>
+      <div class="border rounded bg-yellow-200 p-2 min-w-[900px] mt-5">
+        this box are show width of the element
+      </div>
+      <!-- height  -->
+      <h1 class="p-1 text-2xl">height:</h1>
+
+      <div class="border rounded bg-yellow-200 p-2 h-48">
+        this box are show height of the element
+      </div>
+      <!-- arbitrary value -->
+      <div class="border rounded bg-yellow-200 p-2 h-[100px] mt-5">
+        this box are show height of the element
+      </div>
+      <!-- maximum width  -->
+      <h1 class="p-1 text-2xl">max-height:</h1>
+      <div class="border rounded bg-yellow-200 p-2 max-h-[300px] mt-5">
+        this box are show height of the element
+      </div>
+      <!-- minimum width  -->
+      <h1 class="p-1 text-2xl">min-height:</h1>
+      <div class="border rounded bg-yellow-200 p-2 min-h-[200px] mt-5">
+          this box are show height of the element
+        </div>
+        
+        <!-- font family -->
+        
+        <h1 class="p-1 text-2xl">font-family:</h1>
+       <p class="h-[120px] w-[450px] border border-gray-400 rounded-lg mt-7 ml-7 p-4 bg-gray-100 font-mono">
+  Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsam inventore quas, tenetur distinctio cupiditate eos a maxime saepe officia praesentium.
+</p>
+
+    </main>
+    <footer></footer>
+  </body>
+</html>
